@@ -217,3 +217,7 @@ mechanisms:
     name: "A mechanism is not done until it is wired, measured, and self-surfacing"
     file: mechanisms/27-mechanism-wired-measured-self-surfacing.md
     scope: meta
+  - id: 28
+    name: "Least reading load"
+    file: mechanisms/28-least-reading-load.md
+    scope: process

@@ -6,6 +6,17 @@
 
 ---
 
+## v3.6 -- Mechanism #28: least reading load
+
+**Date:** 2026-11-29
+
+### Added
+
+- **`mechanisms/28-least-reading-load.md`** -- anything a person reads carries the fewest things to read, on one shared symbol set; domain rule lists (design, marketing) inherit from it. Mirrors the private source of truth (HWW #28).
+- **`mechanisms.yaml`**, **`README.md`** -- entry, row and count (28).
+
+---
+
 ## v3.5 -- Mechanism #16 clarified: an order, not a ceiling
 
 **Date:** 2026-10-23
