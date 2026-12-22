@@ -1,6 +1,20 @@
 {
-  "name": "claude-mechanisms",
-  "description": "15 mechanisms for Claude Code. Not rules. Not principles. Mechanisms with triggers and retry logic.",
-  "version": "1.0.0",
-  "author": "Christophe Capel"
+  "name": "operating-mechanisms",
+  "displayName": "Claude Mechanisms",
+  "description": "20+ operating mechanisms for Claude Code. Not rules, not principles: mechanisms with a trigger, a check and a failure alert, so a lesson learned once stays learned.",
+  "version": "3.7.0",
+  "author": {
+    "name": "Christophe Capel",
+    "url": "https://github.com/christophecapel"
+  },
+  "homepage": "https://github.com/christophecapel/claude-mechanisms",
+  "repository": "https://github.com/christophecapel/claude-mechanisms",
+  "license": "MIT",
+  "keywords": [
+    "mechanisms",
+    "hooks",
+    "workflow",
+    "best-practices",
+    "claude-code"
+  ]
 }

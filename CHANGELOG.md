@@ -6,6 +6,23 @@
 
 ---
 
+## v3.7 -- Install as a plugin from this repo
+
+**Date:** 2026-12-22
+
+### Added
+
+- **`.claude-plugin/marketplace.json`** -- this repo is now its own plugin marketplace: `claude plugin marketplace add christophecapel/claude-mechanisms`, then `claude plugin install operating-mechanisms@claude-mechanisms`.
+- **`skills/apply/SKILL.md`** -- the plugin's one skill, `/operating-mechanisms:apply`: picks the mechanisms that fit a problem, reads them and applies their "How to apply" steps. Before this the plugin loaded nothing.
+
+### Changed
+
+- **`.claude-plugin/plugin.json`** -- plugin renamed `operating-mechanisms` (Claude Code reserves plugin names that start with `claude-`); version 3.7.0, matching the tag; description tier-anchored ("20+ mechanisms", was "15 mechanisms"); homepage, repository, license.
+- **`README.md`** -- opens with what it is, a 2-command install and how it works in 5 lines; the old `git clone` into `~/.claude/plugins/` step is gone (Claude Code does not load plugins from there). Version badge v3.7 (was v3.1); id range (1-28) (was 1-25).
+- **`install.md`** -- plugin option uses the marketplace; drops the stale "15 mechanisms".
+
+---
+
 ## v3.6 -- Mechanism #28: least reading load
 
 **Date:** 2026-11-29

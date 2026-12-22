@@ -22,11 +22,20 @@ See mechanisms/ for the full set of operating principles.
 
 ## Option 3: Install as a Claude Code plugin
 
+This repo is its own plugin marketplace. From your shell:
+
 ```bash
-git clone https://github.com/christophecapel/claude-mechanisms.git ~/.claude/plugins/claude-mechanisms
+claude plugin marketplace add christophecapel/claude-mechanisms
+claude plugin install operating-mechanisms@claude-mechanisms
 ```
 
-This installs all 15 mechanisms as a Claude Code plugin. They'll be available in every session automatically.
+Or in one step from inside a session (Claude Code 2.1.275 or later):
+
+```
+/plugin install operating-mechanisms --marketplace christophecapel/claude-mechanisms
+```
+
+The plugin adds the `/operating-mechanisms:apply` skill, which reads the catalog and applies the mechanisms that fit your problem. Claude also loads it by itself when you ask it to stop a mistake recurring. Update with `claude plugin update operating-mechanisms@claude-mechanisms`.
 
 ## Customization
 
