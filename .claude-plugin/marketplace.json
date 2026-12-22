@@ -1,0 +1,15 @@
+{
+  "name": "claude-mechanisms",
+  "description": "Operating mechanisms for Claude Code, by Christophe Capel",
+  "owner": {
+    "name": "Christophe Capel",
+    "url": "https://github.com/christophecapel"
+  },
+  "plugins": [
+    {
+      "name": "operating-mechanisms",
+      "source": "./",
+      "description": "20+ operating mechanisms for Claude Code: triggers, checks and failure alerts that keep a lesson learned"
+    }
+  ]
+}

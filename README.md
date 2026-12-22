@@ -2,8 +2,27 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Built for](https://img.shields.io/badge/Built%20for-Claude%20Code-orange.svg)
-![Version](https://img.shields.io/badge/version-v3.1-blue.svg)
+![Version](https://img.shields.io/badge/version-v3.7-blue.svg)
 ![Stability](https://img.shields.io/badge/stability-stable-brightgreen.svg)
+
+**Operating mechanisms for Claude Code: each one a rule with a trigger, a check and a failure alert, so a lesson Claude learns once stays learned.**
+
+## Install
+
+```bash
+claude plugin marketplace add christophecapel/claude-mechanisms
+claude plugin install operating-mechanisms@claude-mechanisms
+```
+
+Or in one step from inside a session (Claude Code 2.1.275 or later): `/plugin install operating-mechanisms --marketplace christophecapel/claude-mechanisms`
+
+## How it works
+
+1. Each mechanism is one short file: the rule, the failure that caused it, and how to apply it.
+2. The plugin adds one skill, `/operating-mechanisms:apply`, which Claude also loads by itself when you ask it to stop a mistake recurring or to design a hook, gate or workflow.
+3. Claude picks the mechanisms that fit, reads them and applies their "How to apply" steps to your repo.
+4. The companion [`claude-mechanisms-tools`](https://github.com/christophecapel/claude-mechanisms-tools) ships hooks and skills that enforce many of them automatically.
+5. Mechanism numbers never change, so "mechanism #17" in your own `CLAUDE.md` stays true.
 
 > "Good intentions don't work. Mechanisms do." -- Jeff Bezos
 
@@ -28,7 +47,7 @@ v3.0 marks the catalog as **stable**. 28 mechanisms cataloged, with implementati
 
 **What stable means here:**
 
-- Existing **mechanism IDs are permanent**. The numbers (1-25) are stable identifiers used by `tools.yaml` `mechanism_ids:` arrays in the toolkit. They never get renumbered or reused.
+- Existing **mechanism IDs are permanent**. The numbers (1-28) are stable identifiers used by `tools.yaml` `mechanism_ids:` arrays in the toolkit. They never get renumbered or reused.
 - Existing **mechanism file paths** (`mechanisms/NN-name.md`) WILL NOT break in v3.x
 - Existing **`mechanisms.yaml` entries** (id, name, file, scope, implementations) preserve their schema in v3.x
 - The bidirectional **cross-link contract** with the toolkit is permanent: every `mechanisms.yaml` `implementations:` path resolves to a real toolkit file
@@ -77,17 +96,9 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to propose new mechanisms.
 | 27 | [A mechanism is not done until it is wired, measured, and self-surfacing](mechanisms/27-mechanism-wired-measured-self-surfacing.md) | Writing a hook/gate/skill is not shipping it; verify the connection (does it fire?), the metric (how do we know it works?), and the trigger (no human memory), not just that the artifact exists |
 | 28 | [Least reading load](mechanisms/28-least-reading-load.md) | Anything a person reads carries the fewest things to read: symbols over words, one symbol set defined beside its thresholds, only what they act on, said once; domain rules inherit, never restate |
 
-## Quick start
+## Without the plugin
 
-**Option 1: Copy what you need**
-
-Browse the [mechanisms/](mechanisms/) directory. Each file is self-contained. Copy any mechanism into your own `CLAUDE.md` or project configuration.
-
-**Option 2: Install as a Claude Code plugin**
-
-```bash
-git clone https://github.com/christophecapel/claude-mechanisms.git ~/.claude/plugins/claude-mechanisms
-```
+Browse the [mechanisms/](mechanisms/) directory. Each file is self-contained: copy any mechanism into your own `CLAUDE.md` or project configuration. See [install.md](install.md) for all options.
 
 ## Tools that implement these mechanisms
 
